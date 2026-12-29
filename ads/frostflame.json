@@ -1,7 +1,7 @@
 {
   "ads": 1,
-  "firstSec": 180,
-  "nextSec": 120,
+  "firstSec": 10,
+  "nextSec": 10,
   "goneDays": 0,
   "list": ["nomorearcade"]
 }
