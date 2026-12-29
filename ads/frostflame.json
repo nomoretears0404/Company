@@ -2,6 +2,6 @@
   "ads": 1,
   "firstSec": 10,
   "nextSec": 10,
-  "goneDays": 0,
-  "list": ["nomorearcade"]
+  "goneDays": 1,
+  "list": ["paperpuzzletown","multiverse-baseball","puzzlevspuzzle"]
 }
