@@ -2,6 +2,6 @@
   "ads": 1,
   "firstSec": 180,
   "nextSec": 120,
-  "goneDays": 7,
-  "list": ["nomorearcade","paperpuzzletown","multiverse-baseball","frostflame","sichuan-duel","puzzlevspuzzle"]
+  "goneDays": 0,
+  "list": ["nomorearcade"]
 }
